@@ -18,7 +18,7 @@ Toutes les données sont publiées sous licence [CC BY 4.0](https://creativecomm
 ## Équipe
 
 - [Simon Gabay](https://gabays.github.io) (Université de Genève), [ORCID](https://orcid.org/0000-0001-9094-4475)
-- Lorenzo Comensoli Antonini (Scuola Normale Superiore), [ORCID](https://orcid.org/0000-0003-1602-4042)
+- [Lorenzo Comensoli Antonini](https://www.sns.it/it/persona/lorenzo-comensoli-antonini) (Scuola Normale Superiore), [ORCID](https://orcid.org/0000-0003-1602-4042)
 
 ## Citer
 
