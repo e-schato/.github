@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: dataset
+title: "e-Schato: Eschatologie dans les textes du XVIe siècle"
+message: "Si vous utilisez les données ou les textes du projet, merci de les citer ainsi."
+authors:
+  - family-names: Gabay
+    given-names: Simon
+    orcid: https://orcid.org/0000-0001-9094-4475
+  - family-names: Comensoli Antonini
+    given-names: Lorenzo
+    orcid: https://orcid.org/0000-0003-1602-4042
+url: "https://e-schato.github.io"
+license: CC-BY-4.0
