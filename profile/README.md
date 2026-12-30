@@ -2,16 +2,16 @@
 
 **Que signifie «eschatologie» pour les hommes et les femmes du XVIe siècle?** Le projet rassemble, édite et analyse des imprimés publiés en France pendant les guerres de Religion, libelles puis sermons, au moyen d'une chaîne de traitement ouverte et reproductible.
 
-🌐 [e-schato.github.io](https://e-schato.github.io) : lire les textes, y chercher un mot, explorer leurs références bibliques
+[e-schato.github.io](https://e-schato.github.io) : lire les textes, y chercher un mot, explorer leurs références bibliques
 
 ## Données
 
 | | Contenu | Dépôt |
 | --- | --- | --- |
-| 📖 **Corpus des libelles** | Éditions TEI : chaque phrase telle qu'imprimée et en orthographe moderne, avec un lien vers l'image de la page | [corpus-libelles](https://github.com/e-schato/corpus-libelles) |
-| 🔍 **Transcription et mise en page** | Pages d'entraînement : images, zones [LADaS](https://github.com/DEFI-COLaF/LADaS)/[SegmOnto](https://github.com/segmonto), lignes et texte, au format ALTO<br>![caractères](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-PRINT-16/main/badges/characters.svg) ![lignes](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-PRINT-16/main/badges/lines.svg) ![fichiers](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-PRINT-16/main/badges/files.svg) | [ESCHATO-FR-PRINT-16](https://github.com/e-schato/ESCHATO-FR-PRINT-16) |
-| ✍️ **Normalisation** | Phrases imprimées et leur version en orthographe moderne, au format de [FreEMnorm](https://github.com/FreEM-corpora/FreEMnorm)<br>![phrases](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-NORM-16/main/badges/phrases.svg) ![livres](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-NORM-16/main/badges/livres.svg) | [ESCHATO-FR-NORM-16](https://github.com/e-schato/ESCHATO-FR-NORM-16) |
-| 🖥️ **Site** | Le code du site, construit à partir des fichiers TEI | [e-schato.github.io](https://github.com/e-schato/e-schato.github.io) |
+| **Corpus des libelles** | Éditions TEI : chaque phrase telle qu'imprimée et en orthographe moderne, avec un lien vers l'image de la page | [corpus-libelles](https://github.com/e-schato/corpus-libelles) |
+| **Transcription et mise en page** | Pages d'entraînement : images, zones [LADaS](https://github.com/DEFI-COLaF/LADaS)/[SegmOnto](https://github.com/segmonto), lignes et texte, au format ALTO<br>![caractères](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-PRINT-16/main/badges/characters.svg) ![lignes](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-PRINT-16/main/badges/lines.svg) ![fichiers](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-PRINT-16/main/badges/files.svg) | [ESCHATO-FR-PRINT-16](https://github.com/e-schato/ESCHATO-FR-PRINT-16) |
+| **Normalisation** | Phrases imprimées et leur version en orthographe moderne, au format de [FreEMnorm](https://github.com/FreEM-corpora/FreEMnorm)<br>![phrases](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-NORM-16/main/badges/phrases.svg) ![livres](https://raw.githubusercontent.com/e-schato/ESCHATO-FR-NORM-16/main/badges/livres.svg) | [ESCHATO-FR-NORM-16](https://github.com/e-schato/ESCHATO-FR-NORM-16) |
+| **Site** | Le code du site, construit à partir des fichiers TEI | [e-schato.github.io](https://github.com/e-schato/e-schato.github.io) |
 
 Toutes les données sont publiées sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Les images des livres restent aux conditions des bibliothèques qui les conservent.
 
